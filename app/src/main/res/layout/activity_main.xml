@@ -1,0 +1,41 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#061826" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="22dp" android:gravity="center_horizontal">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="J.A.R.V.I.S" android:textColor="#00D4FF" android:textSize="30sp"
+            android:textStyle="bold" android:layout_marginTop="24dp"/>
+        <TextView android:id="@+id/statusText" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="PERSONAL ASSISTANT • READY"
+            android:textColor="#B8D8E8" android:textSize="12sp" android:layout_marginTop="8dp"/>
+        <RadioGroup android:id="@+id/modeGroup" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="horizontal"
+            android:gravity="center" android:layout_marginTop="28dp">
+            <RadioButton android:id="@+id/offlineMode" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Offline" android:textColor="#FFFFFF"
+                android:checked="true"/>
+            <RadioButton android:id="@+id/onlineMode" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Online" android:textColor="#FFFFFF"/>
+        </RadioGroup>
+        <TextView android:id="@+id/replyText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="नमस्ते! मैं JARVIS हूँ।"
+            android:textColor="#FFFFFF" android:textSize="18sp" android:gravity="center"
+            android:padding="20dp" android:layout_marginTop="22dp"/>
+        <Button android:id="@+id/listenButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="🎙 बोलकर कमांड दें"
+            android:layout_marginTop="16dp"/>
+        <EditText android:id="@+id/commandInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="या यहाँ कमांड लिखें"
+            android:textColor="#FFFFFF" android:textColorHint="#A9C0CC"
+            android:inputType="textCapSentences" android:layout_marginTop="14dp"/>
+        <Button android:id="@+id/runButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="कमांड चलाएँ"/>
+        <Button android:id="@+id/memoryButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="मेरी लोकल मेमोरी"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="नोट: यह शुरुआती सुरक्षित बेस है। Android कुछ सिस्टम कंट्रोल के लिए आपकी पुष्टि मांगता है।"
+            android:textColor="#A9C0CC" android:textSize="12sp" android:gravity="center"
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</ScrollView>
